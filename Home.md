@@ -1,1 +1,1 @@
-Welcome to the foody wiki!
+go to the guide to findout how to fix some problems;
